@@ -295,29 +295,6 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .histoire { margin: 0 auto 12px; max-width: 26em; font-size: 21px; }
 
-/* ---------- Galerie ---------- */
-.galerie { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; align-items: start; }
-.galerie:has(> :only-child) { grid-template-columns: 1fr; width: 78%; margin-left: auto; margin-right: auto; }
-.galerie__item {
-  display: block; padding: 4px; background: var(--degrade-or);
-  box-shadow: 0 12px 24px -14px rgba(74, 52, 32, .55);
-  transition: transform .3s ease;
-}
-.galerie__item:nth-child(2) { margin-top: 36px; }
-.galerie__item:hover { transform: translateY(-3px); }
-.galerie__item img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
-
-.visionneuse {
-  padding: 0; border: 0; background: transparent; max-width: 94vw; max-height: 92vh; overflow: visible;
-}
-.visionneuse::backdrop { background: rgba(40, 28, 16, .88); }
-.visionneuse img { max-width: 94vw; max-height: 86vh; width: auto; border: 4px solid var(--or-clair); }
-.visionneuse__fermer {
-  position: absolute; top: -18px; right: -10px; width: 44px; height: 44px; border-radius: 50%;
-  border: 1px solid var(--or); background: var(--ivoire); color: var(--or-fonce);
-  font: 30px/1 var(--serif); cursor: pointer;
-}
-
 /* ---------- Programme ---------- */
 .programme { list-style: none; margin: 0; padding: 0; position: relative; }
 .programme::before {

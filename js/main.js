@@ -88,21 +88,6 @@ const CONFIG = {
       icItineraire + 'Itinéraire</a>';
   });
 
-  /* ---------- Galerie : agrandir une photo ---------- */
-  const visionneuse = document.getElementById("visionneuse");
-  if (visionneuse && visionneuse.showModal) {
-    const grande = visionneuse.querySelector("img");
-    document.querySelectorAll(".galerie__item").forEach(lien => {
-      lien.addEventListener("click", e => {
-        e.preventDefault();
-        grande.src = lien.href;
-        grande.alt = lien.querySelector("img").alt;
-        visionneuse.showModal();
-      });
-    });
-    visionneuse.addEventListener("click", () => visionneuse.close());
-  }
-
   /* ---------- Apparition au défilement ---------- */
   const blocs = document.querySelectorAll(".revele");
   if ("IntersectionObserver" in window && !reduit) {
