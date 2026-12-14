@@ -18,7 +18,7 @@ site/
 | Le plan de l'église                    | `js/main.js`, `eglise: { lat: …, lng: … }`                         |
 | Le lieu de la réception                | `js/main.js`, `reception: { lat: …, lng: … }`                       |
 | La date du compte à rebours            | `js/main.js`, `dateMariage` (heure GMT = heure de Ouagadougou)      |
-| Une photo                              | remplacer le fichier dans `img/` **en gardant le même nom** (galerie : `galerie-1.jpg`, `galerie-2.jpg`) |
+| Une photo                              | remplacer le fichier dans `img/` **en gardant le même nom** (galerie : `galerie-1.jpg`) |
 | Les couleurs                           | `css/style.css`, en haut (`--or`, `--ivoire`, `--rouge`…)            |
 
 **Récupérer les coordonnées d'un lieu :** ouvrir Google Maps, appuyer longuement sur le lieu, puis copier les deux nombres affichés (par exemple `12.3340515, -1.480503`).

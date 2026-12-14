@@ -297,6 +297,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 /* ---------- Galerie ---------- */
 .galerie { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; align-items: start; }
+.galerie:has(> :only-child) { grid-template-columns: 1fr; width: 78%; margin-left: auto; margin-right: auto; }
 .galerie__item {
   display: block; padding: 4px; background: var(--degrade-or);
   box-shadow: 0 12px 24px -14px rgba(74, 52, 32, .55);
